@@ -1,6 +1,6 @@
 # Nicola Mastromarino
 
-> AI Engineer at Machine Learning Reply specializing in Generative AI, RAG architectures, LLMOps pipelines, and Cloud Native platforms.
+> AI Engineer at Machine Learning Reply focused on AI platforms, agentic systems, enterprise RAG, LLMOps, and secure cloud-native architecture.
 
 ## Key Metrics & Impact
 
@@ -19,18 +19,19 @@
 - **Medical RAG Question Answering System:** Hybrid RAG pipeline with QLoRA fine-tuned BioMistral-7B and S1–S5 ablation study (+190% Token F1 vs baseline).
 - **FactKG — Graph RAG:** Knowledge Graph-grounded RAG system for factual verification and hallucination reduction (-40% hallucinations).
 - **Facial Expression Recognition:** Deep Learning computer vision pipeline ([GitHub](https://github.com/NicolaM99/facial-expression-recognition)).
+- **Enterprise CI/CD — Battleship:** Modular Java application with automated CI/CD, quality assurance and Docker deployment.
 
 ## Tech Stack
 
-- **Generative AI & LLMs:** RAG, Graph RAG, LLMOps, QLoRA, Hugging Face, TensorFlow, PyTorch.
-- **Cloud & DevSecOps:** AWS, Google Cloud Platform (GCP), Kubernetes, Docker, Terraform, GitHub Actions.
-- **Languages & Data:** Python, Java, C++, PostgreSQL, MongoDB, OpenCV, YOLO.
+- **AI Engineering & LLMOps:** Agentic Workflows, Agent Development Kit (ADK), RAG, GraphRAG, QLoRA, Model Evaluation, Model Armor, PyTorch, Hugging Face, FAISS, BM25.
+- **Cloud & DevSecOps:** Google Cloud Platform (GCP), AWS, Kubernetes, Terraform, Docker, GitHub Actions, Morpheus CMP, CI/CD, IAM/RBAC.
+- **Languages & Core Systems:** Python, SQL, Bash, REST APIs, Linux, microservices, SOLID.
 
 ## Certifications
 
 - Google Cloud Certified — Cloud Digital Leader (2025)
-- AWS Educate — Introduction to Cloud 101 (2025)
-- Google Cloud Skills Boost — Digital Transformation (2025)
+- Google Cloud Partner Specialist — Gemini Enterprise Agent Development (2026)
+- Google Cloud Partner Specialist — Gemini Enterprise Deployment (2026)
 
 ## Contact & Profiles
 
