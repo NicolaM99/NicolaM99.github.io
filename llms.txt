@@ -16,9 +16,9 @@
 
 ## Featured AI Systems & Case Studies
 
-- **Medical RAG Question Answering System:** Hybrid RAG pipeline with QLoRA fine-tuned BioMistral-7B and S1–S5 ablation study (+190% Token F1 vs baseline).
-- **FactKG — Graph RAG:** Knowledge Graph-grounded RAG system for factual verification and hallucination reduction (-40% hallucinations).
-- **Facial Expression Recognition:** Deep Learning computer vision pipeline ([GitHub](https://github.com/NicolaM99/facial-expression-recognition)).
+- **[Medical RAG Question Answering System](https://github.com/NicolaM99/medical-rag-qa):** Hybrid RAG pipeline with QLoRA fine-tuned BioMistral-7B and S1–S5 ablation study (+190% Token F1 vs baseline).
+- **[FactKG — Graph RAG](https://github.com/NicolaM99/factkg-graphrag):** Knowledge Graph-grounded fact verification (73.50% accuracy on 9,041 claims).
+- **Facial Expression Recognition:** Deep Learning computer vision pipeline ([GitHub](https://github.com/NicolaM99/Facial-Expression-Recognition-for-Social-Robot-Interaction)).
 - **Enterprise CI/CD — Battleship:** Modular Java application with automated CI/CD, quality assurance and Docker deployment.
 
 ## Tech Stack
