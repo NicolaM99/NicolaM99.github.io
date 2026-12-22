@@ -1,37 +1,39 @@
 # Nicola Mastromarino
 
-> AI Engineer at Machine Learning Reply focused on AI platforms, agentic systems, enterprise RAG, LLMOps, and secure cloud-native architecture.
+> AI Engineer | Applied AI & Cloud Systems — AI Engineer at Machine Learning Reply (previously Cloud Consultant at Nimbus Reply), specializing in Retrieval-Augmented Generation (RAG), GraphRAG, Agentic AI & Model Context Protocol (MCP), LLMOps, Cloud-Native Systems, and AI Security.
 
 ## Key Metrics & Impact
 
-- **-70% ops:** Operational overhead reduction through automated Cloud-Native & LLMOps pipelines.
-- **+190% Token F1:** Improvement in Medical RAG Question Answering over baseline.
-- **-40% hallucinations:** Reduction in LLM hallucinations via hybrid RAG & Knowledge Graph grounding.
+- **-70% manual ops:** Operational provisioning overhead reduction via Python automation and Morpheus Data API (Nimbus Reply).
+- **+190% Token F1:** Relative improvement (`0.090 -> 0.261`) in Medical RAG Question Answering (`S4` Hybrid RAG + QLoRA vs. `S1` prompt-only baseline, 306 test queries).
+- **-36% hallucination proxy:** Relative reduction (`26.5% -> 17.0%`) in false-positive answers on unanswerable clinical queries via QLoRA fine-tuning of BioMistral-7B and explicit `NO_ANSWER` abstention (research prototype).
 
 ## Main Pages & Resources
 
-- [Portfolio](https://nicolam99.github.io/): Personal website, bio, enterprise experience, case studies, tech stack, and certifications.
-- [CV (LaTeX source)](https://nicolam99.github.io/Nicola_Mastromarino_CV.tex): Curriculum Vitae source in LaTeX format.
-- [L'Arte di Rallentare nell'Era dell'Iper-Velocità](https://www.artedirallentare.it/): Published book by Nicola Mastromarino.
+- [Portfolio](https://nicolam99.github.io/): Personal engineering portfolio, experience, interactive RAG architecture blueprint, tech stack, and credentials.
+- [CV (PDF)](https://nicolam99.github.io/assets/documents/Nicola_Mastromarino_CV.pdf): Curriculum Vitae in PDF format ([LaTeX source](https://nicolam99.github.io/Nicola_Mastromarino_CV.tex)).
+- [L'Arte di Rallentare nell'Era dell'Iper-Velocità](https://www.artedirallentare.it/): Published essay on Generative AI, cognitive load, and deep work (July 2026).
 
-## Featured AI Systems & Case Studies
+## Featured Repositories & Case Studies
 
-- **[Medical RAG Question Answering System](https://github.com/NicolaM99/medical-rag-qa):** Hybrid RAG pipeline with QLoRA fine-tuned BioMistral-7B and S1–S5 ablation study (+190% Token F1 vs baseline).
-- **[FactKG — Graph RAG](https://github.com/NicolaM99/factkg-graphrag):** Knowledge Graph-grounded fact verification (73.50% accuracy on 9,041 claims).
-- **Facial Expression Recognition:** Deep Learning computer vision pipeline ([GitHub](https://github.com/NicolaM99/Facial-Expression-Recognition-for-Social-Robot-Interaction)).
-- **Enterprise CI/CD — Battleship:** Modular Java application with automated CI/CD, quality assurance and Docker deployment.
+- **[Medical RAG Question Answering](https://github.com/NicolaM99/medical-rag-qa):** Research prototype over ~100,000 de-identified MIMIC-III clinical notes combining BM25 + S-PubMedBERT/FAISS hybrid retrieval, Reciprocal Rank Fusion, 4-bit QLoRA fine-tuning of BioMistral-7B, and S1–S5 comparative evaluation.
+- **[FactKG — GraphRAG](https://github.com/NicolaM99/factkg-graphrag):** Knowledge-graph-grounded claim verification over DBpedia 2015 (`9.9M` nodes) with 1-hop subgraph retrieval and 4-bit Llama-3 8B Instruct (`73.50%` accuracy across `9,041` claims).
+- **[TF Guard MCP](https://github.com/NicolaM99/tf-guard-mcp):** Read-only Python Model Context Protocol (MCP) server (`v0.1.0`, Beta) for deterministic Terraform drift inspection, static cloud security auditing (`8` policy rules), sensitive value redaction, and isolated temporary-workspace patch validation.
+- **[Clinical Text Engine](https://github.com/NicolaM99/clinical-text-de-identification-normalization-engine):** Lightweight rule-based FastAPI service for clinical identifier pattern redaction, shorthand expansion (`27` canonical terms), and character-bounded text chunking.
+- **[Facial Expression Recognition](https://github.com/NicolaM99/Facial-Expression-Recognition-for-Social-Robot-Interaction):** Undergraduate Computer Science thesis archive evaluating Residual Masking Networks on AffectNet (`57.2%` 7-class accuracy, Cohen's kappa `0.501`) with a systematic PICO/SPIDER review for social robotics.
+- **[Engineering Portfolio](https://github.com/NicolaM99/NicolaM99.github.io):** Source repository for `nicolam99.github.io` hosted on GitHub Pages.
 
 ## Tech Stack
 
-- **AI Engineering & LLMOps:** Agentic Workflows, Agent Development Kit (ADK), RAG, GraphRAG, QLoRA, Model Evaluation, Model Armor, PyTorch, Hugging Face, FAISS, BM25.
-- **Cloud & DevSecOps:** Google Cloud Platform (GCP), AWS, Kubernetes, Terraform, Docker, GitHub Actions, Morpheus CMP, CI/CD, IAM/RBAC.
-- **Languages & Core Systems:** Python, SQL, Bash, REST APIs, Linux, microservices, SOLID.
+- **Applied AI, Agentic Systems & LLMOps:** Retrieval-Augmented Generation (RAG), GraphRAG, Model Context Protocol (MCP), Agent Development Kit (ADK), Agentic Workflows, QLoRA, Model Evaluation, Model Armor, PyTorch, Hugging Face, FAISS, BM25.
+- **Cloud-Native Systems & AI Security:** Google Cloud Platform (GCP), AWS, Terraform, Kubernetes, Docker, GitHub Actions, Morpheus CMP, CI/CD, least-privilege IAM/RBAC, DevSecOps.
+- **Languages & Core Systems:** Python, FastAPI, SQL, Bash, Java, REST APIs, Linux, microservices, SOLID.
 
 ## Certifications
 
-- Google Cloud Certified — Cloud Digital Leader (2025)
-- Google Cloud Partner Specialist — Gemini Enterprise Agent Development (2026)
-- Google Cloud Partner Specialist — Gemini Enterprise Deployment (2026)
+- Google Cloud Partner Specialist — Gemini Enterprise Agent Development (Oct 2026 – Apr 2027)
+- Google Cloud Partner Specialist — Gemini Enterprise Deployment (Oct 2026 – Apr 2027)
+- Google Cloud Certified — Cloud Digital Leader (Jun 2025 – Jun 2028)
 
 ## Contact & Profiles
 
