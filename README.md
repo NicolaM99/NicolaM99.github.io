@@ -1,81 +1,51 @@
-# Nicola Mastromarino
+![Engineering Portfolio — AI Engineer · Applied AI & Cloud Systems](docs/assets/cover.png)
 
-**AI Engineer | AI Platforms · Applied AI Architecture**
+# Engineering Portfolio — Nicola Mastromarino
 
-[Portfolio](https://nicolam99.github.io/) · [LinkedIn](https://www.linkedin.com/in/nicola-mastromarino-3a3b74189/) · [GitHub](https://github.com/NicolaM99) · [Email](mailto:nickmastromarino54@gmail.com)
+**AI Engineer | Applied AI & Cloud Systems**
 
-## Professional profile
+Source repository for [nicolam99.github.io](https://nicolam99.github.io/), hosted on GitHub Pages.
 
-AI Engineer at **Machine Learning Reply**, with previous experience as a Cloud Consultant at **Nimbus Reply**. My work focuses on agentic AI systems, enterprise retrieval-augmented generation, LLM evaluation and secure cloud-native architectures.
+[Live Website](https://nicolam99.github.io/) · [GitHub Profile](https://github.com/NicolaM99) · [LinkedIn](https://www.linkedin.com/in/nicola-mastromarino-3a3b74189/) · [Machine-Readable Profile (`llms.txt`)](llms.txt)
 
-My engineering approach combines applied machine learning with infrastructure automation, security, governance and operational reliability.
+---
 
-## Engineering focus
+## Professional Focus
 
-| Domain | Technologies and methods |
-| --- | --- |
-| AI Engineering & LLMOps | Agent Development Kit (ADK), multi-agent orchestration, RAG, GraphRAG, QLoRA, model evaluation, Model Armor, PyTorch, Hugging Face, FAISS, BM25 |
-| Cloud & DevSecOps | Google Cloud, AWS, Kubernetes, Terraform, Docker, GitHub Actions, Morpheus CMP, CI/CD, IAM/RBAC |
-| Languages & Core Systems | Python, SQL, Bash, Java, REST APIs, Linux, microservices, SOLID |
+AI Engineer at **Machine Learning Reply** (previously Cloud Consultant at **Nimbus Reply**), specializing in applied AI systems and cloud-native infrastructure:
 
-## Selected projects
+| Domain | Technologies & Methods |
+| :--- | :--- |
+| **Applied AI & LLMOps** | Retrieval-Augmented Generation (RAG), GraphRAG, Agentic AI, Model Context Protocol (MCP), Agent Development Kit (ADK), QLoRA fine-tuning, LLM evaluation, PyTorch, Hugging Face, FAISS, BM25 |
+| **Cloud-Native & AI Security** | Google Cloud, AWS, Terraform, Docker, Kubernetes, GitHub Actions, Morpheus CMP, Model Armor, least-privilege IAM/RBAC, DevSecOps |
+| **Core Software Engineering** | Python, FastAPI, SQL, Bash, Java, REST APIs, Linux, modular services |
 
-### [Medical RAG Question Answering System](https://github.com/NicolaM99/medical-rag-qa)
+---
 
-Research project developed for the Short Master in Generative AI at the University of Bari Aldo Moro.
+## Featured Projects Linked on the Site
 
-Clinical document question answering over approximately 100,000 de-identified MIMIC-III notes. The experimental architecture evaluates lexical and dense retrieval, reciprocal rank fusion, adaptive query routing, QLoRA fine-tuning of BioMistral-7B and explicit abstention.
+1. [**Medical RAG Question Answering**](https://github.com/NicolaM99/medical-rag-qa) — Hybrid BM25 + PubMedBERT/FAISS retrieval, Reciprocal Rank Fusion, and 4-bit QLoRA fine-tuning of BioMistral-7B over ~100K MIMIC-III clinical notes (`Token F1` `0.090 -> 0.261`, `+190%` relative; `Hallucination Proxy` `26.5% -> 17.0%`, `−36%` relative; research prototype).
+2. [**FactKG — GraphRAG**](https://github.com/NicolaM99/factkg-graphrag) — Knowledge-graph-grounded claim verification over DBpedia 2015 with 4-bit Llama-3 8B Instruct (`73.50%` accuracy across `9,041` test claims).
+3. [**TF Guard MCP**](https://github.com/NicolaM99/tf-guard-mcp) — Read-only Python MCP server (`v0.1.0`, Beta) for Terraform drift inspection, static cloud security auditing, sensitive output redaction, and isolated patch validation.
+4. [**Clinical Text Engine**](https://github.com/NicolaM99/clinical-text-de-identification-normalization-engine) — Rule-based FastAPI service for pattern redaction, clinical abbreviation normalization, and character-bounded chunking.
+5. [**Facial Expression Recognition**](https://github.com/NicolaM99/Facial-Expression-Recognition-for-Social-Robot-Interaction) — Undergraduate computer vision thesis archive evaluating Residual Masking Networks on AffectNet for social robotics.
 
-| Evaluation metric | Prompt-only baseline | RAG + QLoRA |
-| --- | ---: | ---: |
-| Token F1 | 0.090 | 0.261 |
-| Hallucination rate | 26.5% | 17.0% |
-| No-answer accuracy | 24.3% | 51.4% |
+---
 
-Recorded experimental results on 306 test questions: **+190% relative Token F1 improvement** and approximately **36% relative reduction in hallucination rate**. These results concern a research prototype, not a clinically validated system.
+## Repository Structure
 
-The repository includes the architecture diagram, experimental notebook and technical report.
+- [`index.html`](index.html) — Self-contained portfolio page (semantic HTML5, inline CSS design tokens, interactive RAG pipeline blueprint, and accessible mobile navigation).
+- [`llms.txt`](llms.txt) — Structured plain-text profile summary for AI agents and search crawlers.
+- [`docs/assets/`](docs/assets) — Repository cover banner and `1280×640` OpenGraph social preview image (`social-preview.png`).
+- [`assets/documents/Nicola_Mastromarino_CV.pdf`](assets/documents/Nicola_Mastromarino_CV.pdf) & [`Nicola_Mastromarino_CV.tex`](Nicola_Mastromarino_CV.tex) — Curriculum Vitae PDF and LaTeX source.
+- [`assets/images/`](assets/images) — SVG favicon and certification icons (`assets/css/` and `assets/js/` retain legacy stylesheet/script snapshots).
+- [`robots.txt`](robots.txt) & [`sitemap.xml`](sitemap.xml) — Crawler directives and XML sitemap.
 
-### [FactKG — GraphRAG](https://github.com/NicolaM99/factkg-graphrag)
+---
 
-Knowledge graph-grounded fact verification using FactKG, DBpedia 2015 and a 4-bit quantized Llama-3 8B Instruct model.
+## Local Preview
 
-- Entity-linked subgraph retrieval and LLM-based claim verification.
-- Recorded accuracy: **73.50% across 9,041 claims**.
-- Evaluation by claim type, including numerical, negation and multi-hop reasoning.
-
-The repository includes the original evaluation notebook and reproduction instructions.
-
-### [Facial Expression Recognition for Social Robot Interaction](https://github.com/NicolaM99/Facial-Expression-Recognition-for-Social-Robot-Interaction)
-
-Undergraduate research project exploring deep learning-based facial expression recognition for human–robot interaction.
-
-### Enterprise CI/CD — Battleship
-
-Modular Java application exploring automated CI/CD, software quality assurance and containerized deployment. Further details are available in the [portfolio](https://nicolam99.github.io/#projects).
-
-## Education
-
-- Master's studies in Computer Science — Artificial Intelligence curriculum, University of Bari Aldo Moro.
-- Short Master in Generative AI — University of Bari Aldo Moro.
-
-## Certifications
-
-| Credential | Validity |
-| --- | --- |
-| Google Cloud Partner Specialist — Gemini Enterprise Agent Development | Oct 2026 – Apr 2027 |
-| Google Cloud Partner Specialist — Gemini Enterprise Deployment | Oct 2026 – Apr 2027 |
-| Google Cloud Certified — Cloud Digital Leader | Jun 2025 – Jun 2028 |
-
-## Publication
-
-[L'Arte di Rallentare nell'Era dell'Iper-Velocità](https://www.artedirallentare.it/) — July 2026.
-
-## About this repository
-
-Source code for my personal portfolio, built with HTML, CSS and JavaScript and hosted on GitHub Pages. It includes professional experience, interactive project case studies, technical skills and credentials.
-
-Run locally without a build step:
+No build toolchain is required:
 
 ```bash
 git clone https://github.com/NicolaM99/NicolaM99.github.io.git
@@ -83,7 +53,4 @@ cd NicolaM99.github.io
 python -m http.server 8000
 ```
 
-Open [localhost:8000](http://localhost:8000).
-
-Additional resources: [CV source](Nicola_Mastromarino_CV.tex) · [Machine-readable profile](llms.txt).
-
+Open `http://localhost:8000` in a browser.
